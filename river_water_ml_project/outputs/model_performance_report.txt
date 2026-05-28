@@ -1,0 +1,73 @@
+======================================================================
+  AI-Based River Water Quality Reconstruction
+  Bhima River, MPCB | Model Performance Report
+======================================================================
+
+Parameter: pH  (n=583 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         0.272     0.354     0.327
+  SVR        0.282     0.365     0.286
+  XGB        0.273     0.353     0.332 ◄ BEST
+  ANN        0.307     0.392     0.176
+
+Parameter: DO  (n=555 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         0.452     0.630     0.798
+  SVR        0.545     0.754     0.716
+  XGB        0.441     0.614     0.809 ◄ BEST
+  ANN        0.627     0.827     0.661
+
+Parameter: BOD  (n=579 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         1.682     2.756     0.790
+  SVR        1.733     2.814     0.783
+  XGB        1.681     2.821     0.773
+  ANN        1.739     2.700     0.794 ◄ BEST
+
+Parameter: COD  (n=582 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         5.180     8.733     0.773 ◄ BEST
+  SVR        6.032     9.922     0.731
+  XGB        5.251     9.030     0.761
+  ANN        5.916     9.240     0.756
+
+Parameter: Nitrate  (n=558 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         1.387     2.095     0.267
+  SVR        1.398     2.092     0.281
+  XGB        1.351     2.044     0.306 ◄ BEST
+  ANN        1.626     2.268     0.147
+
+Parameter: Fecal_Coliform  (n=490 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF        85.485   158.293     0.349
+  SVR      101.952   190.831     0.056
+  XGB       78.017   149.541     0.423 ◄ BEST
+  ANN       99.088   169.544     0.255
+
+Parameter: WQI  (n=491 samples)
+  Model        MAE      RMSE        R²
+  ----------------------------------------
+  RF         2.955     4.070     0.888
+  SVR        3.788     5.168     0.820
+  XGB        2.593     3.604     0.912 ◄ BEST
+  ANN        3.866     5.268     0.812
+
+
+======================================================================
+Missing Value Fill Summary:
+  pH             :  77 values  (mean=7.79, σ=0.25)
+  DO             : 105 values  (mean=4.60, σ=1.37)
+  BOD            :  81 values  (mean=7.68, σ=3.93)
+  COD            :  78 values  (mean=30.33, σ=17.10)
+  Nitrate        : 102 values  (mean=3.03, σ=1.57)
+  Fecal_Coliform : 170 values  (mean=157.59, σ=132.38)
+  WQI            : 169 values  (mean=60.45, σ=10.86)
+
+Total missing values filled: 782
